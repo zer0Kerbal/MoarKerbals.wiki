@@ -1,0 +1,6 @@
+hti.screenshot(
+    html_file='*.htm', css_file='style.css',
+    save_as='*.png'
+)
+
+html2image --html *.htm -save-as *.png
